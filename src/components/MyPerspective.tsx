@@ -33,6 +33,12 @@ const principles = [
   },
 ];
 
+const jumpLinks = [
+  { href: "#perspective", label: "How I think" },
+  { href: "#framework", label: "Value chain" },
+  { href: "#kit", label: "Companion kit" },
+];
+
 export function MyPerspective() {
   return (
     <section
@@ -41,46 +47,54 @@ export function MyPerspective() {
       aria-labelledby="perspective-heading"
     >
       <div className="mx-auto max-w-[1280px] px-4 py-16 sm:px-6 sm:py-20 lg:px-12 lg:py-28">
-        <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
-          <div className="lg:col-span-5">
-            <h1
-              id="perspective-heading"
-              className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
+        <nav aria-label="On this page" className="mb-10 flex flex-wrap gap-3 sm:mb-12">
+          {jumpLinks.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              className="inline-flex min-h-11 items-center rounded-full border border-border px-5 text-sm font-medium hover:bg-muted btn-accent-outline"
             >
-              How I Think
-            </h1>
-            <div className="mt-8 space-y-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
-              <p>Most AI transformations don&rsquo;t fail because of technology.</p>
-              <p>
-                They fail because strategy, operating models, governance, adoption, and measurement
-                are treated as separate initiatives rather than a connected system.
-              </p>
-              <p>
-                My work focuses on helping organizations close those gaps and turn AI ambition into
-                measurable business outcomes.
-              </p>
-            </div>
-          </div>
+              {link.label}
+            </a>
+          ))}
+        </nav>
 
-          <div className="lg:col-span-6 lg:col-start-7">
-            <div className="space-y-12 border-t border-rule pt-12 lg:space-y-14 lg:border-t-0 lg:pt-0">
-              {principles.map((principle) => (
-                <article key={principle.number}>
-                  <div className="font-mono text-xs tracking-[0.2em] text-accent">
-                    {principle.number}
-                  </div>
-                  <h3 className="mt-3 font-display text-xl leading-tight tracking-tight sm:text-2xl lg:text-3xl">
-                    {principle.title}
-                  </h3>
-                  <div className="mt-4 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                    {principle.body.map((paragraph) => (
-                      <p key={paragraph}>{paragraph}</p>
-                    ))}
-                  </div>
-                </article>
-              ))}
-            </div>
+        <div className="max-w-3xl">
+          <h1
+            id="perspective-heading"
+            className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
+          >
+            How I Think
+          </h1>
+          <div className="mt-8 space-y-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
+            <p>Most AI transformations don&rsquo;t fail because of technology.</p>
+            <p>
+              They fail because strategy, operating models, governance, adoption, and measurement
+              are treated as separate initiatives rather than a connected system.
+            </p>
+            <p>
+              My work focuses on helping organizations close those gaps and turn AI ambition into
+              measurable business outcomes.
+            </p>
           </div>
+        </div>
+
+        <div className="mt-14 grid gap-x-16 gap-y-12 sm:grid-cols-2 lg:mt-20">
+          {principles.map((principle) => (
+            <article key={principle.number} className="border-t border-rule pt-6">
+              <div className="font-mono text-xs tracking-[0.2em] text-accent">
+                {principle.number}
+              </div>
+              <h3 className="mt-3 font-display text-xl leading-tight tracking-tight sm:text-2xl lg:text-3xl">
+                {principle.title}
+              </h3>
+              <div className="mt-4 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                {principle.body.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </div>
+            </article>
+          ))}
         </div>
       </div>
     </section>
