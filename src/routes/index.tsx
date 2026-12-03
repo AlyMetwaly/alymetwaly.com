@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import portraitAsset from "@/assets/portrait.JPG";
+import heroPhoto from "@/assets/home-hero-comms-summit.jpg";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 import { ProofSection } from "@/components/ProofSection";
 import { absoluteUrl } from "@/lib/site";
@@ -77,8 +77,8 @@ function Home() {
           <div className="lg:col-span-4">
             <div className="relative">
               <img
-                src={portraitAsset}
-                alt="Aly Metwaly"
+                src={heroPhoto}
+                alt="Aly Metwaly speaking on stage at Comms Summit, holding a microphone"
                 className="w-full aspect-[4/5] object-cover"
                 style={{ background: "var(--muted)" }}
               />

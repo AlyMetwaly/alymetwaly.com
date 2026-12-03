@@ -1,9 +1,21 @@
 import { Link } from "@tanstack/react-router";
+import commsSummitPhoto from "@/assets/speaking-comms-summit-2026.jpg";
 import vergeEpicenterPhoto from "@/assets/speaking-verge-epicenter.png";
 import dashPhoto from "@/assets/speaking-dash.png";
 import menaPanelPhoto from "@/assets/speaking-mena-panel.png";
 
 const engagements = [
+  {
+    year: "2026",
+    event: "Comms Summit",
+    format: "Fireside chat",
+    title: "The Inside Story: What Really Happens When AI Meets the Workforce",
+    description:
+      "Fireside chat on what happens inside organizations when AI moves from pilots to everyday work, why rollouts stall, and the role communications plays in adoption.",
+    image: commsSummitPhoto,
+    alt: "Aly Metwaly speaking into a microphone at Comms Summit, in front of a blue stage backdrop",
+    objectPosition: "50% 50%",
+  },
   {
     year: "2026",
     event: "Verge Future of Work",
