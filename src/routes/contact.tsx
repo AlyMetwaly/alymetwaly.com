@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import portraitSquare from "@/assets/portrait-square.jpg";
 import { absoluteUrl } from "@/lib/site";
 import type { ContactTopic } from "@/lib/contact";
 import { ContactSection } from "@/components/ContactSection";
@@ -46,6 +47,7 @@ function ContactPage() {
         headline="Let's talk."
         description="Two ways to reach me. Choose the one that best fits your message."
         headingId="contact-page-heading"
+        avatar={{ src: portraitSquare, alt: "Aly Metwaly" }}
       />
       <ContactSection topic={topic} />
     </SiteLayout>

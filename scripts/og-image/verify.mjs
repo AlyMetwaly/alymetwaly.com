@@ -10,7 +10,7 @@ import sharp from "sharp";
 import { readFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
-const SRC = "public/og-image-v2.png";
+const SRC = "public/og-image-v3.png";
 const OUT = "scratch/og-image";
 
 const { canvas, boxes } = JSON.parse(readFileSync(join(OUT, "layout.json"), "utf8"));

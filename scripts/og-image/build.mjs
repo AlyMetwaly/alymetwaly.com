@@ -1,4 +1,6 @@
-// Render the Open Graph card to public/og-image-v2.png.
+// Render the Open Graph card to public/og-image-v3.png. The version suffix is
+// bumped whenever the picture changes: LinkedIn, WhatsApp and Slack cache the
+// image by URL, so reusing a name keeps showing the old card.
 //
 // Built as HTML rendered by Playwright rather than composited by hand, so the
 // layout stays editable: change the markup and CSS below and re-run.
@@ -6,8 +8,8 @@
 //   node scripts/og-image/build.mjs
 //
 // No network at generation time. Fonts are read from public/fonts/ and inlined
-// as data URIs; the portrait is cropped from src/assets/portrait.JPG (the
-// original, never the hashed build output, which changes on every rebuild).
+// as data URIs; the portrait is cropped from src/assets/about-ai-finland-flat-blue.jpg
+// (the original, never the hashed build output, which changes on every rebuild).
 import { chromium } from "playwright";
 import sharp from "sharp";
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
@@ -27,15 +29,16 @@ const PANEL = { x: 712, y: 72, w: 368, h: 486 };
 // ---------------------------------------------------------------------------
 // Portrait crop
 // ---------------------------------------------------------------------------
-// Measured on src/assets/portrait.JPG (2001x3002):
-//   hair top    y = 393      chin        y = 1020   -> head height 627px
-//   face center x = 995      shoulders   x = 360..1665
+// Measured on src/assets/about-ai-finland-flat-blue.jpg (900x1200):
+//   hair top    y = 98       chin        y = 620    -> head height 522px
+//   face left   x = 272      face right  x = 640
 //
-// Crop keeps the shoulders nearly whole and leaves headroom above the hair.
-// Aspect matches PANEL (384/486 = 0.790) so nothing is distorted.
-const PORTRAIT = "src/assets/portrait.JPG";
-const CROP = { left: 455, top: 203, width: 1200, height: 1585 };
-const HEAD = { hairTop: 393, chin: 1020, faceLeft: 750, faceRight: 1238 };
+// Full width, trimmed 11px off the bottom so the aspect matches PANEL
+// (368/486 = 0.757) and nothing is distorted. The photo already has the
+// headroom, so the crop starts at the top edge.
+const PORTRAIT = "src/assets/about-ai-finland-flat-blue.jpg";
+const CROP = { left: 0, top: 0, width: 900, height: 1189 };
+const HEAD = { hairTop: 98, chin: 620, faceLeft: 272, faceRight: 640 };
 
 const SURFACE_TOKENS = "src/styles.css";
 
@@ -201,9 +204,9 @@ if (out.length > LIMIT) {
   mode = "palette-quantized";
 }
 
-writeFileSync("public/og-image-v2.png", out);
+writeFileSync("public/og-image-v3.png", out);
 
-const meta = await sharp("public/og-image-v2.png").metadata();
+const meta = await sharp("public/og-image-v3.png").metadata();
 const panelScale = PANEL.h / CROP.height;
 const headPx = (HEAD.chin - HEAD.hairTop) * panelScale;
 const headroomPx = (HEAD.hairTop - CROP.top) * panelScale;

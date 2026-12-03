@@ -1,4 +1,4 @@
-import portraitAsset from "@/assets/portrait.JPG";
+import portraitAsset from "@/assets/portrait-square.jpg";
 import { absoluteUrl, IDENTITY, SITE_URL } from "@/lib/site";
 import { SAME_AS } from "@/lib/social";
 

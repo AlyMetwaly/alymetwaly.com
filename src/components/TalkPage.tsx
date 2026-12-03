@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
-import portraitAsset from "@/assets/portrait.JPG";
+import portraitAsset from "@/assets/portrait-square.jpg";
 import { Mark } from "@/components/SocialLinks";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 import { absoluteUrl, IDENTITY } from "@/lib/site";
@@ -168,18 +168,13 @@ export function TalkPage({ talk }: { talk: Talk }) {
             )}
 
             <div className="mt-7 flex items-center gap-4">
-              {/*
-                objectPosition, not a separate cropped asset. The source is a
-                2:3 full-length shot, so object-cover on a circle takes a
-                square slice and the browser default of 50% starts that slice
-                at 501px -- below the top of the head at 390px, which clips it.
-                15% starts at 150px: whole head, a little headroom, same zoom.
-              */}
+              {/* portrait-square.jpg is already a tight square crop of the head
+                  and shoulders, so no objectPosition tuning is needed. */}
               <img
                 src={portraitAsset}
                 alt={IDENTITY.name}
                 className="h-14 w-14 shrink-0 rounded-full object-cover sm:h-16 sm:w-16"
-                style={{ background: "var(--muted)", objectPosition: "50% 15%" }}
+                style={{ background: "var(--muted)" }}
               />
               <div className="min-w-0">
                 <p className="font-display text-lg leading-tight tracking-tight sm:text-xl">
