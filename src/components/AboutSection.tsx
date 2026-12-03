@@ -1,4 +1,4 @@
-import aboutPhoto from "@/assets/about-journey.png";
+import aboutPhoto from "@/assets/about-ai-finland-flat-blue.jpg";
 
 const values = [
   {
@@ -36,7 +36,7 @@ export function AboutSection() {
           <div className="lg:col-span-5">
             <img
               src={aboutPhoto}
-              alt="Aly Metwaly in a formal suit, smiling on a wooden dock beside the water."
+              alt="Aly Metwaly smiling in a dark suit and bow tie against a blue background"
               loading="lazy"
               className="w-full max-w-full aspect-[3/4] object-cover object-center"
             />
