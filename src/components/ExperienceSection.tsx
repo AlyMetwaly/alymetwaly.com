@@ -26,6 +26,11 @@ const work = [
       "Authored and operationalized a reusable AI change and adoption playbook, applied across business units, together with a cross-functional transformation team. The playbook covers a Change Management model for enterprise AI transformation, integrating leadership enablement, adoption paths, champions networks, governance, continuous learning, measurement, and operating cadence into a repeatable system for scaling AI adoption.",
     outcome:
       "A consistent, measurable, and repeatable approach to AI adoption, applied across business units.",
+    anchor: {
+      value: "Enterprise-wide",
+      caption: "One repeatable adoption approach across business units",
+      small: true,
+    },
   },
   {
     org: "Nokia · R&D unit, 1,000+ people",
@@ -37,6 +42,7 @@ const work = [
       "Built a structured enablement model with metrics, training, champion networks, and lightweight governance, and supported the rollout and adoption of Microsoft 365 Copilot, GitHub Copilot, and Cursor in the unit.",
     outcome:
       "Weekly active GitHub Copilot users grew about 2.7 times in three months in one R&D unit, after two years of low use, once role-based targets, measurement and champions were in place. 5× scale-up of an AI-enabled solution in 8 weeks. Estimated annual capacity of about 31 engineer-years, from survey-based time savings, for about 560 hours of focused effort, roughly 100:1.",
+    anchor: { value: "2.7×", caption: "weekly active GitHub Copilot users in three months" },
   },
   {
     org: "Nokia · Chief People Office",
@@ -47,6 +53,7 @@ const work = [
     action:
       "Worked on the global rollout, aligning executive intent with execution across 20 cross-functional workstreams and 255 roadmap items.",
     outcome: "A global program of 20 workstreams and 255 roadmap items, covering 74,000 employees.",
+    anchor: { value: "74,000", caption: "employees covered · 20 workstreams · 255 roadmap items" },
   },
   {
     org: "Nokia · 5G/6G Silicon R&D",
@@ -58,7 +65,20 @@ const work = [
       "Established execution discipline across architecture, software, implementation, verification, and platform teams, driving transparency, alignment, risk management, and delivery focus.",
     outcome:
       "On-plan delivery of high-complexity silicon projects; foundation for the execution discipline now applied to enterprise AI.",
+    anchor: {
+      value: "On plan",
+      caption: "delivery of high-complexity silicon projects",
+      small: true,
+    },
   },
+];
+
+// Oldest to newest, left to right. The cases below run newest first.
+const timeline = [
+  { years: "2022 – 2024", label: "Silicon", detail: "5G/6G programs" },
+  { years: "2025", label: "People Office", detail: "Perform to Win" },
+  { years: "2025 – Present", label: "R&D adoption", detail: "1,000+ engineers" },
+  { years: "2026 – Present", label: "Enterprise", detail: "Company-wide enablement" },
 ];
 
 export function ExperienceSection() {
@@ -85,7 +105,32 @@ export function ExperienceSection() {
           </p>
         </div>
 
-        <div className="divide-y divide-rule border-t border-b border-rule mt-8">
+        <ol
+          aria-label="Career progression, oldest to newest"
+          className="relative mt-10 grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-4 sm:gap-y-0"
+        >
+          <span
+            aria-hidden="true"
+            className="absolute left-0 right-0 top-[9px] hidden h-px bg-border sm:block"
+          />
+          {timeline.map((t, i) => (
+            <li key={t.label} className="relative sm:pt-7">
+              <span
+                aria-hidden="true"
+                className={`mb-3 block h-[15px] w-[15px] rounded-full border-2 border-accent sm:absolute sm:left-0 sm:top-[2px] sm:mb-0 ${i === timeline.length - 1 ? "bg-accent" : "bg-background"}`}
+              />
+              <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
+                {t.years}
+              </div>
+              <div className="mt-2 font-display text-2xl leading-[1.1] tracking-tight">
+                {t.label}
+              </div>
+              <div className="mt-1 text-sm text-muted-foreground">{t.detail}</div>
+            </li>
+          ))}
+        </ol>
+
+        <div className="divide-y divide-rule border-t border-b border-rule mt-10">
           {work.map((w, i) => (
             <article
               key={i}
@@ -96,6 +141,16 @@ export function ExperienceSection() {
                   <AccentYear year={w.year} />
                 </div>
                 <div className="mt-2 text-sm font-medium">{w.org}</div>
+                <div className="mt-6 sm:mt-7">
+                  <div
+                    className={`font-display leading-none tracking-tight text-accent ${w.anchor.small ? "text-3xl" : "text-5xl lg:text-6xl"}`}
+                  >
+                    {w.anchor.value}
+                  </div>
+                  <div className="mt-2 max-w-[24ch] text-xs leading-snug text-muted-foreground">
+                    {w.anchor.caption}
+                  </div>
+                </div>
               </div>
               <div className="lg:col-span-9">
                 <h3 className="mb-4 font-display text-2xl leading-[1.05] tracking-tight sm:mb-6 sm:text-3xl lg:text-4xl">
@@ -114,7 +169,7 @@ export function ExperienceSection() {
                     </dt>
                     <dd className="text-foreground/85">{w.action}</dd>
                   </div>
-                  <div>
+                  <div className="border-l-2 border-accent bg-muted px-4 py-4 md:-my-1">
                     <dt className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-2">
                       Outcome
                     </dt>
