@@ -16,13 +16,27 @@ const proofMetrics = BUILDING_METRIC_IDS.map((id) => {
   return metric;
 });
 
-const topics = [
+type TopicLink = { label: string; href: string };
+
+const topics: ReadonlyArray<{
+  id: string;
+  title: string;
+  status: string;
+  paragraph: string;
+  links?: ReadonlyArray<TopicLink>;
+  /** Shown instead of a link while the repo is not public. */
+  linkFallback?: string;
+}> = [
   {
     id: "adoption-playbook",
     title: "AI coding adoption playbook",
     status: "Public",
     paragraph:
       "A practical rollout kit for moving AI coding tools from access to regular use across engineering teams. It has guides, templates and a small adoption scorecard.",
+    links: ADOPTION_PLAYBOOK_REPO_URL
+      ? [{ label: "View the adoption playbook repo", href: ADOPTION_PLAYBOOK_REPO_URL }]
+      : [],
+    linkFallback: "Repo coming soon",
   },
   {
     id: "agent-rules",
@@ -30,6 +44,7 @@ const topics = [
     status: "Partly public",
     paragraph:
       "The rules, reusable skills and review points that tell Cursor and Claude Code how to work in my repos. They live in the repo, not in chat history. Most are private. A first set is public as Cursor plugins. They are early and not yet submitted to a marketplace.",
+    links: [{ label: "View the agent plugins repo", href: AGENT_PLUGINS_REPO_URL }],
   },
   {
     id: "this-website",
@@ -37,6 +52,10 @@ const topics = [
     status: "Public",
     paragraph:
       "The code is MIT-licensed. The site is prerendered for static hosting. The build fails if a route or an asset is missing, so broken pages never ship.",
+    links: [
+      { label: "Site source on GitHub", href: SITE_SOURCE_REPO_URL },
+      { label: "GitHub profile", href: GITHUB_URL },
+    ],
   },
   {
     id: "content-pipeline",
@@ -59,7 +78,7 @@ const topics = [
     paragraph:
       "A 12-month system for learning the AI stack. It holds dossiers on the tools and companies I follow.",
   },
-] as const;
+];
 
 const sectionHeadingClass =
   "font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl";
@@ -68,6 +87,8 @@ const externalLinkClass = "link-accent-underline inline-flex min-h-11 items-cent
 export function BuildingSection() {
   return (
     <>
+      <ScorecardProof />
+
       <section
         id="building"
         className="section-anchor border-b border-border"
@@ -99,6 +120,25 @@ export function BuildingSection() {
                   <p className="text-base leading-relaxed text-muted-foreground sm:text-lg">
                     {topic.paragraph}
                   </p>
+                  {topic.links?.length ? (
+                    <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-base">
+                      {topic.links.map((link) => (
+                        <a
+                          key={link.href}
+                          href={link.href}
+                          target="_blank"
+                          rel="noreferrer"
+                          className={externalLinkClass}
+                        >
+                          {link.label}
+                        </a>
+                      ))}
+                    </p>
+                  ) : topic.linkFallback ? (
+                    <p className="mt-4 inline-flex min-h-11 items-center text-base text-muted-foreground">
+                      {topic.linkFallback}
+                    </p>
+                  ) : null}
                 </div>
               </article>
             ))}
@@ -108,78 +148,6 @@ export function BuildingSection() {
           </p>
         </div>
       </section>
-
-      <section
-        id="building-open"
-        className="section-anchor border-b border-border"
-        aria-labelledby="building-open-heading"
-      >
-        <div className="mx-auto max-w-[1280px] px-4 py-16 sm:px-6 sm:py-20 lg:px-12 lg:py-28">
-          <div className="mb-12 sm:mb-16">
-            <h2 id="building-open-heading" className={sectionHeadingClass}>
-              Open to view.
-            </h2>
-          </div>
-          <ul className="space-y-10">
-            <li className="grid gap-4 border-t border-rule pt-10 first:border-t-0 first:pt-0 sm:gap-6 lg:grid-cols-12 lg:gap-12">
-              <h3 className="font-display text-2xl tracking-tight sm:text-3xl lg:col-span-4">
-                This website
-              </h3>
-              <p className="flex flex-wrap gap-x-6 gap-y-2 text-base lg:col-span-8">
-                <a
-                  href={SITE_SOURCE_REPO_URL}
-                  target="_blank"
-                  rel="noreferrer"
-                  className={externalLinkClass}
-                >
-                  Site source on GitHub
-                </a>
-                <a href={GITHUB_URL} target="_blank" rel="noreferrer" className={externalLinkClass}>
-                  GitHub profile
-                </a>
-              </p>
-            </li>
-            <li className="grid gap-4 border-t border-rule pt-10 first:border-t-0 first:pt-0 sm:gap-6 lg:grid-cols-12 lg:gap-12">
-              <h3 className="font-display text-2xl tracking-tight sm:text-3xl lg:col-span-4">
-                Adoption playbook
-              </h3>
-              <p className="flex flex-wrap gap-x-6 gap-y-2 text-base lg:col-span-8">
-                {ADOPTION_PLAYBOOK_REPO_URL ? (
-                  <a
-                    href={ADOPTION_PLAYBOOK_REPO_URL}
-                    target="_blank"
-                    rel="noreferrer"
-                    className={externalLinkClass}
-                  >
-                    View the adoption playbook repo
-                  </a>
-                ) : (
-                  <span className="inline-flex min-h-11 items-center text-muted-foreground">
-                    Coming soon
-                  </span>
-                )}
-              </p>
-            </li>
-            <li className="grid gap-4 border-t border-rule pt-10 first:border-t-0 first:pt-0 sm:gap-6 lg:grid-cols-12 lg:gap-12">
-              <h3 className="font-display text-2xl tracking-tight sm:text-3xl lg:col-span-4">
-                Agent plugins
-              </h3>
-              <p className="flex flex-wrap gap-x-6 gap-y-2 text-base lg:col-span-8">
-                <a
-                  href={AGENT_PLUGINS_REPO_URL}
-                  target="_blank"
-                  rel="noreferrer"
-                  className={externalLinkClass}
-                >
-                  View the agent plugins repo
-                </a>
-              </p>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <ScorecardProof />
 
       <section
         id="building-proof"
