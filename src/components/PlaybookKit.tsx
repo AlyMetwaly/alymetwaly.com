@@ -11,7 +11,11 @@ const linkClass = "link-accent-underline inline-flex min-h-11 items-center text-
 export function PlaybookKit() {
   if (!ADOPTION_PLAYBOOK_REPO_URL) return null;
   return (
-    <section className="border-t border-border" aria-labelledby="playbook-kit-heading">
+    <section
+      id="kit"
+      className="section-anchor border-t border-border"
+      aria-labelledby="playbook-kit-heading"
+    >
       <div className="mx-auto max-w-[1280px] px-4 py-12 sm:px-6 sm:py-16 lg:px-12 lg:py-20">
         <h2
           id="playbook-kit-heading"
