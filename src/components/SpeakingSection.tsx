@@ -1,8 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import commsSummitPhoto from "@/assets/speaking-comms-summit-2026.jpg";
-import vergeEpicenterPhoto from "@/assets/speaking-verge-epicenter.png";
-import dashPhoto from "@/assets/speaking-dash.png";
-import menaPanelPhoto from "@/assets/speaking-mena-panel.png";
+import vergeEpicenterPhoto from "@/assets/speaking-verge-epicenter.jpg";
+import dashPhoto from "@/assets/speaking-dash.jpg";
+import menaPanelPhoto from "@/assets/speaking-mena-panel.jpg";
 
 const engagements = [
   {
@@ -146,9 +146,9 @@ export function SpeakingSection() {
             ))}
           </ul>
           <p className="mt-6 text-sm text-muted-foreground">
-            Latest talk: <em>The Human Premium</em>, SPLASH, August 2026.{" "}
+            Talk page and workbook:{" "}
             <Link to="/splash" className="text-foreground link-accent-underline">
-              Talk page and workbook
+              <em>The Human Premium</em>, SPLASH, August 2026
             </Link>
           </p>
         </div>
