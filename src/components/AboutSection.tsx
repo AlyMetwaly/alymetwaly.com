@@ -37,7 +37,6 @@ export function AboutSection() {
             <img
               src={aboutPhoto}
               alt="Aly Metwaly smiling in a dark suit and bow tie against a blue background"
-              loading="lazy"
               className="w-full max-w-full aspect-[3/4] object-cover object-center"
             />
           </div>
