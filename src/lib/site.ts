@@ -43,7 +43,7 @@ export function absoluteUrl(path: string): string {
  * about a week, and a new path is far more reliable than asking its cache to
  * refresh. Bump to -v3 if the artwork changes again.
  */
-export const OG_IMAGE = absoluteUrl("/og-image-v2.png");
+export const OG_IMAGE = absoluteUrl("/og-image-v3.png");
 export const OG_IMAGE_WIDTH = "1200";
 export const OG_IMAGE_HEIGHT = "630";
 export const OG_IMAGE_ALT =
