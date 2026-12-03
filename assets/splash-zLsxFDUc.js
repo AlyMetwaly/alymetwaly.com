@@ -1,0 +1,1 @@
+import{l as e,n as t,s as n}from"./index-p4PZ9CW5.js";var r=e(),i=()=>(0,r.jsx)(t,{talk:n});export{i as component};
