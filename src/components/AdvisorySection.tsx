@@ -43,9 +43,9 @@ export function AdvisorySection() {
             <img
               src={advisoryPhoto}
               alt="Aly Metwaly in a dark suit and tie, smiling, with a lake behind him"
-              width={640}
-              height={800}
-              className="mt-8 aspect-[4/5] w-full max-w-[260px] object-cover"
+              width={900}
+              height={1200}
+              className="mt-8 aspect-[3/4] w-full max-w-full object-cover object-center"
             />
           </div>
           <div className="lg:col-span-6 lg:col-start-7 space-y-6 text-lg text-muted-foreground leading-relaxed self-end">
