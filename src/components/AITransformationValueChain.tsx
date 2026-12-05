@@ -4,7 +4,7 @@ export const valueChainSteps = [
     label: "Strategy",
     question: "What are we trying to achieve?",
     description:
-      "Define the business outcomes, strategic priorities, transformation ambition, and success criteria that AI should enable.",
+      "Define the business outcomes, strategic priorities, transformation ambition, and success criteria that AI should enable. Decide where to invest and what to stop.",
   },
   {
     id: "operating-model",
@@ -32,7 +32,7 @@ export const valueChainSteps = [
     label: "Measurement",
     question: "How do we know what is working?",
     description:
-      "Define adoption indicators, outcome metrics, feedback loops, and value-tracking mechanisms that support evidence-based decisions.",
+      "Define adoption indicators, outcome metrics, feedback loops, and value-tracking mechanisms that support evidence-based decisions. Keep the layers apart: use does not prove depth, and depth does not prove productivity.",
   },
   {
     id: "business-value",

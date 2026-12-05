@@ -42,6 +42,10 @@ export function SignatureFramework() {
               Each stage answers a distinct question. Weak links in the chain limit what the others
               can deliver.
             </p>
+            <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+              It is a loop, not a line. Evidence shows what changed, the mechanism explains why, and
+              the decision follows: expand, change, or stop. That decision goes back into strategy.
+            </p>
           </div>
 
           <div className="grid items-start gap-12 lg:grid-cols-2 lg:gap-x-12 lg:gap-y-8">

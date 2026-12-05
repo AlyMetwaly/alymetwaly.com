@@ -5,6 +5,7 @@ import { MyPerspective } from "@/components/MyPerspective";
 import { SignatureFramework } from "@/components/SignatureFramework";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 import { PlaybookKit } from "@/components/PlaybookKit";
+import { OutcomesScorecard } from "@/components/OutcomesScorecard";
 
 export const Route = createFileRoute("/playbook")({
   head: () => ({
@@ -42,6 +43,7 @@ function PlaybookPage() {
     <SiteLayout>
       <MyPerspective />
       <SignatureFramework />
+      <OutcomesScorecard />
       <PlaybookKit />
     </SiteLayout>
   );

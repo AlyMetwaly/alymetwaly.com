@@ -5,6 +5,7 @@ const principles = [
     body: [
       "Technology alone does not change organizations.",
       "Sustainable transformation requires changes in leadership, operating models, governance, incentives, and ways of working.",
+      "The work itself has to be redesigned around what AI makes possible.",
     ],
   },
   {
@@ -13,6 +14,7 @@ const principles = [
     body: [
       "Most organizations already have access to powerful AI tools.",
       "The challenge is creating sustained adoption, behavior change, and measurable business impact.",
+      "Adoption is necessary, but usage alone is not success. The test is whether the work gets better.",
     ],
   },
   {
@@ -36,6 +38,7 @@ const principles = [
 const jumpLinks = [
   { href: "#perspective", label: "How I think" },
   { href: "#framework", label: "Value chain" },
+  { href: "#scorecard", label: "Scorecard" },
   { href: "#kit", label: "Companion kit" },
 ];
 
