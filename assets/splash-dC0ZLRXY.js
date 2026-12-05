@@ -1,0 +1,1 @@
+import{l as e,n as t,s as n}from"./index-C6Ca4ft6.js";var r=e(),i=()=>(0,r.jsx)(t,{talk:n});export{i as component};
