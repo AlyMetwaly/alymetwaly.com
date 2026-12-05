@@ -13,7 +13,7 @@ const principles = [
     title: "Adoption matters more than capability.",
     body: [
       "Most organizations already have access to powerful AI tools.",
-      "The challenge is creating sustained adoption, behavior change, and measurable business impact.",
+      "The challenge is lasting use and new habits that show up in business results.",
       "Adoption is necessary, but usage alone is not success. The test is whether the work gets better.",
     ],
   },
@@ -65,7 +65,7 @@ export function MyPerspective() {
             id="perspective-heading"
             className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
           >
-            How I Think
+            How I think
           </h1>
           <div className="mt-8 space-y-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
             <p>

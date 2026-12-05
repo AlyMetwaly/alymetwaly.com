@@ -65,7 +65,7 @@ export function SiteHeader() {
             }}
             activeOptions={{ exact: true }}
           >
-            Let's Talk
+            Let's talk
           </Link>
         </div>
         <div className="relative lg:static">

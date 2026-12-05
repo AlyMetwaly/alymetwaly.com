@@ -55,17 +55,19 @@ const formats = [
   { label: "Keynotes", detail: "Executive audiences on AI transformation at scale" },
   { label: "Panels", detail: "Industry and leadership forums on enterprise AI" },
   { label: "Roundtables", detail: "Closed-door sessions with transformation leaders" },
-  { label: "Executive retreats", detail: "Strategy offsites and leadership immersions" },
-  { label: "Leadership offsites", detail: "Working sessions on operating model design" },
+  {
+    label: "Retreats and offsites",
+    detail: "Working sessions on strategy and operating model design",
+  },
 ];
 
 const themes = [
-  "Enterprise AI Transformation",
-  "AI Adoption at Scale",
-  "AI Operating Models",
-  "Leadership in the AI Era",
-  "Future of Work",
-  "Innovation & Organizational Change",
+  "Enterprise AI transformation",
+  "AI adoption at scale",
+  "AI operating models",
+  "Leadership in the AI era",
+  "Future of work",
+  "Innovation and organizational change",
 ];
 
 export function SpeakingSection() {
@@ -189,8 +191,7 @@ export function SpeakingSection() {
                 Need something different?
               </p>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Sessions can be customized based on your audience, industry, and desired business
-                outcomes.
+                I tailor each session to your audience, industry and goals.
               </p>
             </aside>
             <Link
@@ -198,7 +199,7 @@ export function SpeakingSection() {
               search={{ topic: "speaking" }}
               className="inline-flex mt-10 px-5 py-3 rounded-full text-sm font-medium border border-border hover:bg-background btn-accent-outline"
             >
-              Request a Speaking Engagement
+              Request a speaking engagement
             </Link>
           </div>
         </div>

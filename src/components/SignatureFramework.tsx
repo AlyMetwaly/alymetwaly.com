@@ -15,7 +15,7 @@ export function SignatureFramework() {
             id="framework-heading"
             className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
           >
-            From Strategy to Business Value
+            From strategy to business value
           </h2>
           <p className="mt-3 font-display text-2xl leading-[1.05] tracking-tight text-muted-foreground sm:text-3xl lg:text-4xl">
             AI Transformation Value Chain
@@ -24,9 +24,8 @@ export function SignatureFramework() {
             The AI Transformation Value Chain is a high-level view of my AI Transformation Playbook.
           </p>
           <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-            It captures how I approach AI transformation as a connected system, linking strategy,
-            operating models, governance, adoption, measurement, and execution to deliver measurable
-            business outcomes.
+            It shows how I run AI transformation as one system, from strategy to measured business
+            results.
           </p>
         </div>
 
@@ -36,11 +35,10 @@ export function SignatureFramework() {
               From intent to outcomes
             </p>
             <p className="font-display text-2xl lg:text-3xl tracking-tight leading-tight">
-              Six connected stages that turn AI ambition into measurable business value.
+              Six stages, each answering one question.
             </p>
             <p className="mt-6 text-sm text-muted-foreground leading-relaxed">
-              Each stage answers a distinct question. Weak links in the chain limit what the others
-              can deliver.
+              Weak links in the chain limit what the others can deliver.
             </p>
             <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
               It is a loop, not a line. Evidence shows what changed, the mechanism explains why, and

@@ -11,7 +11,7 @@ export const Route = createFileRoute("/experience")({
       {
         name: "description",
         content:
-          "Programs that moved the needle: enterprise AI enablement, engineering adoption, and global transformation at Nokia.",
+          "Programs and results: enterprise AI enablement, engineering adoption, and global transformation at Nokia.",
       },
       { property: "og:title", content: "Experience · Aly Metwaly" },
       {
