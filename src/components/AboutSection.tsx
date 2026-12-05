@@ -28,7 +28,7 @@ export function AboutSection() {
             id="about-heading"
             className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
           >
-            From silicon to operating models.
+            From silicon to operating models
           </h1>
         </div>
 

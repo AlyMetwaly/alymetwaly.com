@@ -21,7 +21,7 @@ export function PlaybookKit() {
           id="playbook-kit-heading"
           className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
         >
-          The companion kit.
+          The companion kit
         </h2>
         <p className="mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
           The Value Chain is the framework. The AI coding adoption playbook is a companion kit for

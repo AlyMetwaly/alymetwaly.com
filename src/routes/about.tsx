@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import portraitAsset from "@/assets/portrait.JPG";
 import { absoluteUrl } from "@/lib/site";
 import { AboutSection } from "@/components/AboutSection";
+import { CareerPath } from "@/components/CareerPath";
 import { SiteLayout } from "@/components/layout/SiteLayout";
 
 export const Route = createFileRoute("/about")({
@@ -39,6 +40,7 @@ function AboutPage() {
   return (
     <SiteLayout>
       <AboutSection />
+      <CareerPath />
     </SiteLayout>
   );
 }

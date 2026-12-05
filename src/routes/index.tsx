@@ -60,7 +60,7 @@ function Home() {
             >
               Enterprise AI,
               <br />
-              <em className="italic text-muted-foreground/90">operationalized</em> at scale.
+              <em className="italic text-muted-foreground/90">operationalized</em> at scale
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:mt-8 sm:text-lg lg:text-xl">
               I lead enterprise AI deployment in engineering organizations: adoption, governance,

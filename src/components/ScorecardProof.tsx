@@ -20,7 +20,7 @@ export function ScorecardProof() {
           id="building-scorecard-heading"
           className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
         >
-          What the scorecard prints.
+          What the scorecard prints
         </h2>
         <p className="mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
           A small tool in the playbook repo. It reads a per-user usage export and prints each signal

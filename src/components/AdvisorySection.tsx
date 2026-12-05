@@ -38,7 +38,7 @@ export function AdvisorySection() {
               id="advisory-heading"
               className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
             >
-              From ambition to action.
+              From ambition to action
             </h1>
             <img
               src={advisoryPhoto}
