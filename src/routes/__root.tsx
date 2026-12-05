@@ -78,14 +78,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Aly Metwaly leads enterprise AI adoption in engineering organizations. Transformation Manager at Nokia, based in Espoo, Finland.",
+          "Aly Metwaly drives enterprise AI adoption, from engineering teams to company-wide programs. Transformation Manager at Nokia, based in Espoo, Finland.",
       },
       { name: "author", content: IDENTITY.name },
       { property: "og:title", content: "Aly Metwaly · Enterprise AI Transformation Leader" },
       {
         property: "og:description",
         content:
-          "Designing AI operating models that scale across complex enterprises. Transformation Manager at Nokia.",
+          "Enterprise AI operating models, governance, and adoption at scale. Transformation Manager at Nokia.",
       },
       { property: "og:type", content: "website" },
       // Card image declared once here so every route inherits it. Routes

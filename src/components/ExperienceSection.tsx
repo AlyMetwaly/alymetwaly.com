@@ -25,7 +25,7 @@ const work = [
     action:
       "Authored and operationalized a reusable AI change and adoption playbook, applied across business units, together with a cross-functional transformation team. The playbook covers a Change Management model for enterprise AI transformation, integrating leadership enablement, adoption paths, champions networks, governance, continuous learning, measurement, and operating cadence into a repeatable system for scaling AI adoption.",
     outcome:
-      "A consistent, measurable, and repeatable approach to AI adoption, applied across business units.",
+      "Adopted beyond the core team. One business group tailored it for its enterprise AI knowledge-tool rollout, and it is the reference for the R&D, D&O and Sales change plans.",
     anchor: {
       value: "Enterprise-wide",
       caption: "One repeatable adoption approach across business units",
@@ -99,9 +99,8 @@ export function ExperienceSection() {
             </h1>
           </div>
           <p className="text-base leading-relaxed text-muted-foreground sm:text-lg lg:col-span-7 lg:col-start-6 lg:self-end">
-            Throughout my career, I have focused on one challenge: turning strategy into execution.
-            The examples below illustrate how I have helped organizations navigate complexity, scale
-            new capabilities, and deliver measurable results.
+            My work is turning strategy into execution. Four programs, newest first, each with the
+            problem, what I did and the result.
           </p>
         </div>
 

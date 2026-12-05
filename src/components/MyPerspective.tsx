@@ -21,8 +21,7 @@ const principles = [
     number: "03",
     title: "Business value is the final metric.",
     body: [
-      "Strategies, pilots, governance frameworks, training programs, and transformation initiatives only matter if they create meaningful outcomes.",
-      "Value creation is the objective. Everything else is an enabler.",
+      "Strategies, pilots, governance frameworks, training programs, and transformation initiatives only matter if they produce business results.",
     ],
   },
   {
@@ -30,7 +29,6 @@ const principles = [
     title: "Transformation succeeds as a system.",
     body: [
       "Strategy, operating models, governance, adoption, and measurement should not be optimized independently.",
-      "Organizations create lasting value when all elements of the transformation system work together.",
     ],
   },
 ];
@@ -70,15 +68,11 @@ export function MyPerspective() {
             How I Think
           </h1>
           <div className="mt-8 space-y-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
-            <p>Most AI transformations don&rsquo;t fail because of technology.</p>
             <p>
-              They fail because strategy, operating models, governance, adoption, and measurement
-              are treated as separate initiatives rather than a connected system.
+              Most AI transformations fail when strategy, operating models, governance, adoption and
+              measurement run as separate projects.
             </p>
-            <p>
-              My work focuses on helping organizations close those gaps and turn AI ambition into
-              measurable business outcomes.
-            </p>
+            <p>My work connects them, so AI shows up in business results.</p>
           </div>
         </div>
 
