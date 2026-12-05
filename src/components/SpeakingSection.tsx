@@ -102,11 +102,11 @@ export function SpeakingSection() {
           <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-8">
             Recent engagements
           </div>
-          <ul className="space-y-px bg-rule border border-rule">
+          <ul className="space-y-6 sm:space-y-8">
             {engagements.map((engagement) => (
               <li
                 key={`${engagement.event}-${engagement.year}`}
-                className="grid bg-background md:grid-cols-12 card-accent-hover"
+                className="grid border border-rule bg-background md:grid-cols-12 card-accent-hover"
               >
                 <div className="relative md:col-span-5 lg:col-span-4 overflow-hidden border-b md:border-b-0 md:border-r border-rule">
                   <div className="aspect-[16/10] w-full">
