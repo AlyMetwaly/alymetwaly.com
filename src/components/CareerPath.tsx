@@ -71,7 +71,7 @@ export function CareerPath() {
           id="path-heading"
           className="mt-3 font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
         >
-          My path, <em className="italic text-accent">2011 to today.</em>
+          My path, <em className="italic text-accent">2011 to today</em>
         </h2>
 
         <ol className="relative mt-10 before:absolute before:bottom-6 before:left-3 before:top-6 before:w-px before:bg-border">

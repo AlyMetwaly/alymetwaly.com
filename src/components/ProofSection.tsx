@@ -14,7 +14,7 @@ export function ProofSection() {
               id="proof-heading"
               className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
             >
-              Outcomes, not opinions.
+              Outcomes, not opinions
             </h2>
           </div>
           <p className="text-base leading-relaxed text-muted-foreground sm:text-lg lg:col-span-7 lg:col-start-6 lg:self-end">

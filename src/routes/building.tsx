@@ -39,7 +39,7 @@ function BuildingPage() {
   return (
     <SiteLayout>
       <PageHero
-        headline="What I am building."
+        headline="What I am building"
         description="I lead enterprise AI transformation, and I build too. I create working tools, workflows, analytics, and open source to test ideas and make deployment repeatable."
         headingId="building-heading"
       />

@@ -82,7 +82,7 @@ export function SpeakingSection() {
               id="speaking-heading"
               className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
             >
-              Keynotes &amp; executive conversations.
+              Keynotes &amp; executive conversations
             </h1>
           </div>
           <div className="lg:col-span-6 lg:col-start-7 space-y-6 text-lg text-muted-foreground leading-relaxed self-end">

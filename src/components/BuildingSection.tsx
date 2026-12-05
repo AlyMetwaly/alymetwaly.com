@@ -97,7 +97,7 @@ export function BuildingSection() {
         <div className="mx-auto max-w-[1280px] px-4 py-16 sm:px-6 sm:py-20 lg:px-12 lg:py-28">
           <div className="mb-12 sm:mb-16">
             <h2 id="building-topics-heading" className={sectionHeadingClass}>
-              What I am working on.
+              What I am working on
             </h2>
           </div>
           <div className="space-y-16 sm:space-y-20">
@@ -157,7 +157,7 @@ export function BuildingSection() {
         <div className="mx-auto max-w-[1280px] px-4 py-16 sm:px-6 sm:py-20 lg:px-12 lg:py-28">
           <div className="mb-12 sm:mb-16">
             <h2 id="building-proof-heading" className={sectionHeadingClass}>
-              Results from enterprise rollouts.
+              Results from enterprise rollouts
             </h2>
           </div>
           <div className="grid border-t border-rule sm:grid-cols-3">
