@@ -4,42 +4,42 @@ export const valueChainSteps = [
     label: "Strategy",
     question: "What are we trying to achieve?",
     description:
-      "Define the business outcomes, strategic priorities, transformation ambition, and success criteria that AI should enable. Decide where to invest and what to stop.",
+      "Define the business outcomes AI should deliver and how success will be judged. Decide where to invest and what to stop.",
   },
   {
     id: "operating-model",
     label: "Operating Model",
-    question: "How do we organize for success?",
+    question: "Who owns what, and who decides?",
     description:
-      "Establish ownership, decision rights, roles, capabilities, and execution structures required to turn strategy into coordinated action.",
+      "Set ownership and decision rights, and the roles that turn strategy into coordinated work.",
   },
   {
     id: "governance",
     label: "Governance",
     question: "How do we make decisions and manage risk?",
     description:
-      "Create the guardrails, accountability, policies, and decision mechanisms needed to scale AI responsibly without unnecessarily slowing execution.",
+      "Set the guardrails and accountability that let AI scale responsibly, without slowing work more than the risk requires.",
   },
   {
     id: "adoption",
     label: "Adoption",
     question: "How do we change behaviors and ways of working?",
     description:
-      "Build leadership alignment, capabilities, communication, communities, and change mechanisms that embed AI into everyday work.",
+      "Align leaders, build skills and grow communities, so AI becomes part of everyday work.",
   },
   {
     id: "measurement",
     label: "Measurement",
     question: "How do we know what is working?",
     description:
-      "Define adoption indicators, outcome metrics, feedback loops, and value-tracking mechanisms that support evidence-based decisions. Keep the layers apart: use does not prove depth, and depth does not prove productivity.",
+      "Track adoption and outcomes, and feed the results into decisions. Keep the layers apart: use does not prove depth, and depth does not prove productivity.",
   },
   {
     id: "business-value",
     label: "Business Value",
-    question: "How do we create lasting outcomes?",
+    question: "What changed for the business?",
     description:
-      "Translate execution and adoption into measurable productivity, innovation, operational, customer, and strategic outcomes.",
+      "Turn execution and adoption into measured results in productivity, operations, customers and strategy.",
   },
 ] as const;
 

@@ -31,8 +31,7 @@ export function ScorecardProof() {
           <figure className="min-w-0 lg:col-span-5">
             <ScorecardFigure />
             <figcaption className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
-              The same week 6 data, drawn as a funnel and a team view. Synthetic data. Invented
-              numbers.
+              The same week 6 data, drawn as a funnel and a team view.
             </figcaption>
           </figure>
           <div className="min-w-0 lg:col-span-7">

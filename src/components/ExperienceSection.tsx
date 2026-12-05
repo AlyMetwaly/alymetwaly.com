@@ -23,7 +23,7 @@ const work = [
     problem:
       "AI adoption was accelerating across the organization, but success depended on more than deploying tools. Without a shared approach to leadership, behavior change, enablement, governance, and measurement, adoption risked becoming fragmented and difficult to scale.",
     action:
-      "Authored and operationalized a reusable AI change and adoption playbook, applied across business units, together with a cross-functional transformation team. The playbook covers a Change Management model for enterprise AI transformation, integrating leadership enablement, adoption paths, champions networks, governance, continuous learning, measurement, and operating cadence into a repeatable system for scaling AI adoption.",
+      "Wrote a reusable AI change and adoption playbook with a cross-functional transformation team, and put it to use across business units. It sets out a change management model for enterprise AI: leadership enablement, adoption paths, champion networks, governance, continuous learning, measurement and operating cadence.",
     outcome:
       "Adopted beyond the core team. One business group tailored it for its enterprise AI knowledge-tool rollout, and it is the reference for the R&D, D&O and Sales change plans.",
     anchor: {
@@ -36,8 +36,7 @@ const work = [
     org: "Nokia · R&D unit, 1,000+ people",
     year: "2025 – Present",
     title: "Adoption-first AI execution across engineering",
-    problem:
-      "AI tools existed in pockets, with no mechanism to convert access into engineering throughput.",
+    problem: "AI tools existed in pockets, with no way to turn access into engineering throughput.",
     action:
       "Built a structured enablement model with metrics, training, champion networks, and lightweight governance, and supported the rollout and adoption of Microsoft 365 Copilot, GitHub Copilot, and Cursor in the unit.",
     outcome:
@@ -58,16 +57,16 @@ const work = [
   {
     org: "Nokia · 5G/6G Silicon R&D",
     year: "2022 – 2025",
-    title: "High-complexity silicon programs",
+    title: "5G/6G silicon programs",
     problem:
-      "A high-complexity 5G/6G silicon program was under significant schedule pressure, with cross-functional dependencies and increasing delivery risk.",
+      "A complex 5G/6G silicon program was under heavy schedule pressure, with many cross-team dependencies and rising delivery risk.",
     action:
-      "Established execution discipline across architecture, software, implementation, verification, and platform teams, driving transparency, alignment, risk management, and delivery focus.",
+      "Established execution discipline across architecture, software, implementation, verification and platform teams: visible status, shared plans and active risk management.",
     outcome:
-      "On-plan delivery of high-complexity silicon projects; foundation for the execution discipline now applied to enterprise AI.",
+      "Silicon projects delivered on plan. I now apply the same execution discipline to enterprise AI.",
     anchor: {
       value: "On plan",
-      caption: "delivery of high-complexity silicon projects",
+      caption: "delivery of 5G/6G silicon projects",
       small: true,
     },
   },
@@ -95,7 +94,7 @@ export function ExperienceSection() {
               id="experience-heading"
               className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
             >
-              Programs that moved the needle
+              Programs and results
             </h1>
           </div>
           <p className="text-base leading-relaxed text-muted-foreground sm:text-lg lg:col-span-7 lg:col-start-6 lg:self-end">
