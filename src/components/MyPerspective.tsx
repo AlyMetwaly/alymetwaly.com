@@ -38,6 +38,7 @@ const principles = [
 const jumpLinks = [
   { href: "#perspective", label: "How I think" },
   { href: "#framework", label: "Value chain" },
+  { href: "#scorecard", label: "Scorecard" },
   { href: "#kit", label: "Companion kit" },
 ];
 
