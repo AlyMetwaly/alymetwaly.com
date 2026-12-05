@@ -57,7 +57,7 @@ const work = [
   },
   {
     org: "Nokia · 5G/6G Silicon R&D",
-    year: "2022 – 2024",
+    year: "2022 – 2025",
     title: "High-complexity silicon programs",
     problem:
       "A high-complexity 5G/6G silicon program was under significant schedule pressure, with cross-functional dependencies and increasing delivery risk.",
@@ -75,7 +75,7 @@ const work = [
 
 // Oldest to newest, left to right. The cases below run newest first.
 const timeline = [
-  { years: "2022 – 2024", label: "Silicon", detail: "5G/6G programs" },
+  { years: "2022 – 2025", label: "Silicon", detail: "5G/6G programs" },
   { years: "2025", label: "People Office", detail: "Perform to Win" },
   { years: "2025 – Present", label: "R&D adoption", detail: "1,000+ engineers" },
   { years: "2026 – Present", label: "Enterprise", detail: "Company-wide enablement" },

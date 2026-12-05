@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import portraitWide from "@/assets/portrait-wide.jpg";
+import contactPhoto from "@/assets/contact-comms-summit.jpg";
 import { absoluteUrl } from "@/lib/site";
 import type { ContactTopic } from "@/lib/contact";
 import { ContactSection } from "@/components/ContactSection";
@@ -47,7 +47,10 @@ function ContactPage() {
         headline="Let's talk"
         description="Two ways to reach me. Choose the one that best fits your message."
         headingId="contact-page-heading"
-        avatar={{ src: portraitWide, alt: "Aly Metwaly" }}
+        avatar={{
+          src: contactPhoto,
+          alt: "Aly Metwaly smiling, speaking into a microphone at Comms Summit",
+        }}
       />
       <ContactSection topic={topic} />
     </SiteLayout>
