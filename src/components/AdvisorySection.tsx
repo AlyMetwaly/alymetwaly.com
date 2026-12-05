@@ -49,22 +49,18 @@ export function AdvisorySection() {
             />
           </div>
           <div className="lg:col-span-6 lg:col-start-7 space-y-6 text-lg text-muted-foreground leading-relaxed self-end">
+            <p>I help leaders and transformation teams move AI from pilots to daily work.</p>
             <p>
-              Practical guidance for leaders and transformation teams navigating AI adoption,
-              operating models, governance, organizational change, and execution at scale.
+              That covers adoption strategy, operating models, governance and measurement. I draw on
+              hands-on work inside Nokia: a 1,000-person R&amp;D rollout and the change playbook for
+              its company-wide AI program.
             </p>
             <p>
-              Drawing on hands-on experience leading enterprise AI transformation initiatives, I
-              help leaders navigate complex decisions, accelerate adoption, and turn AI ambition
-              into measurable business outcomes.
-            </p>
-            <p>
-              My thinking on this is organized around the{" "}
+              My approach follows the{" "}
               <Link to="/playbook" className="text-foreground link-accent-underline">
                 AI Transformation Value Chain
-              </Link>{" "}
-              to help leaders connect strategic ambition with the operating structures, governance,
-              adoption mechanisms, and measurement systems required to deliver business value.
+              </Link>
+              .
             </p>
           </div>
         </div>

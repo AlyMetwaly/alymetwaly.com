@@ -12,7 +12,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Aly Metwaly leads enterprise AI adoption in engineering organizations. Transformation Manager at Nokia. Speaker and author of the AI Transformation Value Chain.",
+          "Aly Metwaly drives enterprise AI adoption, from engineering teams to company-wide programs. Transformation Manager at Nokia. Speaker and author of the AI Transformation Value Chain.",
       },
       {
         name: "keywords",
@@ -63,9 +63,9 @@ function Home() {
               <em className="italic text-muted-foreground/90">operationalized</em> at scale
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:mt-8 sm:text-lg lg:text-xl">
-              I lead enterprise AI deployment in engineering organizations: adoption, governance,
-              measurement, and change. I also build the tools, workflows, and dashboards that make
-              it work in practice.
+              I drive enterprise AI adoption: governance, measurement and change, from a
+              1,000-person R&amp;D unit to Nokia&rsquo;s company-wide AI program. I also build the
+              tools, workflows and dashboards that make it work in practice.
             </p>
             <Link
               to="/building"

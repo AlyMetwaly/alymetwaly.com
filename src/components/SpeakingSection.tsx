@@ -86,14 +86,10 @@ export function SpeakingSection() {
             </h1>
           </div>
           <div className="lg:col-span-6 lg:col-start-7 space-y-6 text-lg text-muted-foreground leading-relaxed self-end">
+            <p>I speak to leaders who want to know what works in practice.</p>
             <p>
-              Available for keynotes, panels, roundtables, executive retreats, and leadership
-              offsites. I speak to leaders who need clarity on what actually works in practice.
-            </p>
-            <p>
-              Talks are grounded in field experience: measurable adoption programs, governance
-              design, and operating models built inside one of the world&rsquo;s most complex
-              R&amp;D organizations.
+              Talks draw on field experience: measurable adoption programs, governance design, and
+              operating models built inside Nokia.
             </p>
           </div>
         </div>

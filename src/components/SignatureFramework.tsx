@@ -61,11 +61,6 @@ export function SignatureFramework() {
           <div className="grid md:grid-cols-12 gap-8 lg:gap-12">
             <div className="md:col-span-7 space-y-6">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                The AI Transformation Value Chain connects strategy, operating models, governance,
-                adoption, and measurement into a coherent transformation system designed to deliver
-                measurable and lasting business value.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
                 Leadership, change management, enablement, and technology operate as cross-cutting
                 enablers across the full value chain. They should not appear as a second or
                 competing framework.
