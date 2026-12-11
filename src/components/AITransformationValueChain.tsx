@@ -51,7 +51,7 @@ export function AITransformationValueChain() {
           <li key={step.id}>
             <article className="py-8 lg:py-10">
               <div className="flex items-baseline gap-4 mb-4">
-                <span className="font-mono text-xs tracking-[0.2em] text-accent">
+                <span className="font-mono text-xs text-accent">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <div className="h-px flex-1 bg-rule" aria-hidden="true" />

@@ -136,7 +136,7 @@ export function ValueChainDiagram() {
           );
         })}
       </svg>
-      <figcaption className="mt-4 text-center font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground lg:text-left">
+      <figcaption className="mt-4 text-center text-xs text-muted-foreground lg:text-left">
         Six connected stages · continuous flow
       </figcaption>
     </figure>

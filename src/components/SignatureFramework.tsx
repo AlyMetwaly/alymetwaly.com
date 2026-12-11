@@ -31,9 +31,7 @@ export function SignatureFramework() {
 
         <div className="border-t border-rule pt-16 lg:pt-20">
           <div className="mb-12 lg:mb-16 max-w-3xl">
-            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-4">
-              From intent to outcomes
-            </p>
+            <p className="text-xs text-muted-foreground mb-4">From intent to outcomes</p>
             <p className="font-display text-2xl lg:text-3xl tracking-tight leading-tight">
               Six stages, each answering one question.
             </p>

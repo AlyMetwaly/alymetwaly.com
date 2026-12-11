@@ -35,7 +35,9 @@ export function ScorecardFigure() {
         ADOPTION SCORECARD
       </text>
       <text className="sc-m" x="24" y="56">
-        SYNTHETIC DATA · WEEK 6 · 12 USERS
+        SYNTHETIC DATA
+        <tspan dx="20">WEEK 6</tspan>
+        <tspan dx="20">12 USERS</tspan>
       </text>
       <line className="sc-r" x1="24" y1="70" x2="456" y2="70" />
       <text className="sc-l" x="24" y="100">

@@ -8,3 +8,4 @@ routeTree.gen.ts
 scratch
 .tanstack
 node_modules.bak
+.claude

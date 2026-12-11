@@ -60,7 +60,7 @@ function Home() {
             >
               Enterprise AI,
               <br />
-              <em className="italic text-muted-foreground/90">deployed</em> at scale
+              deployed at scale
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:mt-8 sm:text-lg lg:text-xl">
               I drive enterprise AI adoption: governance, measurement and change, from a
@@ -86,7 +86,7 @@ function Home() {
                   portrait, so the spacing is tuned for two: gap-y and the top
                   margin were opened up when the third row came out, otherwise
                   the block reads cramped and sits too close to the image. */}
-              <div className="mt-5 grid grid-cols-2 gap-x-6 gap-y-3 text-xs font-mono uppercase tracking-wider text-muted-foreground">
+              <div className="mt-5 grid grid-cols-2 gap-x-6 gap-y-3 text-xs text-muted-foreground">
                 <div>Based</div>
                 <div className="text-foreground">Espoo, FI</div>
                 <div>Focus</div>

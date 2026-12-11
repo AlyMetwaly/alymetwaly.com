@@ -180,9 +180,7 @@ export function TalkPage({ talk }: { talk: Talk }) {
                 <p className="font-display text-lg leading-tight tracking-tight sm:text-xl">
                   {IDENTITY.name}
                 </p>
-                <p className="mt-1 text-[10px] uppercase tracking-[0.16em] text-muted-foreground sm:text-xs">
-                  {JOB_TITLE}
-                </p>
+                <p className="mt-1 text-xs text-muted-foreground">{JOB_TITLE}</p>
                 <Link
                   to="/"
                   className="link-accent-underline mt-1 inline-flex min-h-11 items-center text-sm text-muted-foreground"
@@ -212,9 +210,7 @@ export function TalkPage({ talk }: { talk: Talk }) {
               </a>
             </div>
 
-            <p className="mt-8 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground sm:text-xs">
-              Where I publish
-            </p>
+            <p className="mt-8 text-xs text-muted-foreground">Where I publish</p>
 
             <div className="mt-3 space-y-3">
               {SOCIAL_CTAS.map((cta) => (
@@ -257,7 +253,7 @@ export function TalkPage({ talk }: { talk: Talk }) {
             <ul className="mt-6 max-w-3xl divide-y divide-rule border-t border-rule">
               {pastTalks.map((talkItem) => (
                 <li key={`${talkItem.event}-${talkItem.title}`} className="py-5">
-                  <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground sm:text-xs">
+                  <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-xs text-muted-foreground">
                     <span>{talkItem.date}</span>
                     <span aria-hidden="true">·</span>
                     <span>{talkItem.event}</span>
