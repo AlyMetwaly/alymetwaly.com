@@ -97,9 +97,7 @@ export function SpeakingSection() {
         </div>
 
         <div className="border-t border-rule pt-12 sm:pt-16">
-          <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-8">
-            Recent engagements
-          </div>
+          <div className="text-xs font-medium text-foreground/70 mb-8">Recent engagements</div>
           <ul className="space-y-6 sm:space-y-8">
             {engagements.map((engagement) => (
               <li
@@ -123,16 +121,12 @@ export function SpeakingSection() {
                 </div>
                 <div className="md:col-span-7 lg:col-span-8 p-6 sm:p-8 lg:p-10 flex flex-col justify-center">
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-2 mb-4">
-                    <span className="font-mono text-xs tracking-[0.2em] text-accent">
-                      {engagement.year}
-                    </span>
-                    <span className="font-mono text-[10px] uppercase tracking-[0.18em] px-2 py-1 border rounded-full tag-accent">
+                    <span className="font-mono text-xs text-accent">{engagement.year}</span>
+                    <span className="text-xs px-2 py-1 border rounded-full tag-accent">
                       {engagement.format}
                     </span>
                   </div>
-                  <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground mb-2">
-                    {engagement.event}
-                  </p>
+                  <p className="text-xs text-muted-foreground mb-2">{engagement.event}</p>
                   <h3 className="font-display text-xl sm:text-2xl leading-tight tracking-tight mb-3">
                     <span className="italic">{engagement.title}</span>
                   </h3>
@@ -153,9 +147,7 @@ export function SpeakingSection() {
 
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 border-t border-rule pt-16 mt-16">
           <div className="lg:col-span-5">
-            <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-6">
-              Formats
-            </div>
+            <div className="text-xs font-medium text-foreground/70 mb-6">Formats</div>
             <ul className="space-y-6">
               {formats.map((format) => (
                 <li
@@ -173,9 +165,7 @@ export function SpeakingSection() {
           </div>
 
           <div className="lg:col-span-6 lg:col-start-7">
-            <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-6">
-              Speaking themes
-            </div>
+            <div className="text-xs font-medium text-foreground/70 mb-6">Speaking themes</div>
             <ul className="space-y-4">
               {themes.map((theme) => (
                 <li key={theme} className="flex items-start gap-3 text-sm leading-snug">
@@ -187,9 +177,7 @@ export function SpeakingSection() {
               ))}
             </ul>
             <aside className="mt-8 pt-6 border-t border-rule">
-              <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground mb-2">
-                Need something different?
-              </p>
+              <p className="text-xs text-muted-foreground mb-2">Need something different?</p>
               <p className="text-sm text-muted-foreground leading-relaxed">
                 I tailor each session to your audience, industry and goals.
               </p>

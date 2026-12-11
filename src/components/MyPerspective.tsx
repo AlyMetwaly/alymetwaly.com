@@ -79,9 +79,7 @@ export function MyPerspective() {
         <div className="mt-14 grid gap-x-16 gap-y-12 sm:grid-cols-2 lg:mt-20">
           {principles.map((principle) => (
             <article key={principle.number} className="border-t border-rule pt-6">
-              <div className="font-mono text-xs tracking-[0.2em] text-accent">
-                {principle.number}
-              </div>
+              <div className="font-mono text-xs text-accent">{principle.number}</div>
               <h3 className="mt-3 font-display text-xl leading-tight tracking-tight sm:text-2xl lg:text-3xl">
                 {principle.title}
               </h3>

@@ -66,12 +66,11 @@ export function CareerPath() {
       aria-labelledby="path-heading"
     >
       <div className="mx-auto max-w-[1280px] px-4 py-16 sm:px-6 sm:py-20 lg:px-12 lg:py-24">
-        <p className="section-eyebrow">My story</p>
         <h2
           id="path-heading"
-          className="mt-3 font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
+          className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
         >
-          My path, <em className="italic text-accent">2011 to today</em>
+          My path, 2011 to today
         </h2>
 
         <ol className="relative mt-10 before:absolute before:bottom-6 before:left-3 before:top-6 before:w-px before:bg-border">
@@ -84,7 +83,7 @@ export function CareerPath() {
                 aria-hidden="true"
                 className={`absolute left-[5px] top-[1.2rem] h-[15px] w-[15px] rounded-full border-2 border-accent ${step.study ? "bg-background" : "bg-accent"}`}
               />
-              <span className="font-mono text-xs tracking-[0.12em] text-accent">{step.years}</span>
+              <span className="font-mono text-xs text-accent">{step.years}</span>
               <span className="text-sm font-medium">{step.org}</span>
               <span
                 className={`text-sm ${step.key ? "font-medium text-foreground" : "text-muted-foreground"}`}

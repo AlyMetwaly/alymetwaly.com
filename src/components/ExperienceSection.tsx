@@ -117,9 +117,7 @@ export function ExperienceSection() {
                 aria-hidden="true"
                 className={`mb-3 block h-[15px] w-[15px] rounded-full border-2 border-accent sm:absolute sm:left-0 sm:top-[2px] sm:mb-0 ${i === timeline.length - 1 ? "bg-accent" : "bg-background"}`}
               />
-              <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
-                {t.years}
-              </div>
+              <div className="text-xs text-muted-foreground">{t.years}</div>
               <div className="mt-2 font-display text-2xl leading-[1.1] tracking-tight">
                 {t.label}
               </div>
@@ -135,7 +133,7 @@ export function ExperienceSection() {
               className="group grid gap-6 py-8 sm:py-10 lg:grid-cols-12 lg:gap-10 lg:py-14"
             >
               <div className="lg:col-span-3">
-                <div className="font-mono text-xs tracking-[0.18em] uppercase text-muted-foreground">
+                <div className="text-xs text-muted-foreground">
                   <AccentYear year={w.year} />
                 </div>
                 <div className="mt-2 text-sm font-medium">{w.org}</div>
@@ -156,21 +154,15 @@ export function ExperienceSection() {
                 </h3>
                 <dl className="grid md:grid-cols-3 gap-6 lg:gap-10 text-sm leading-relaxed">
                   <div>
-                    <dt className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-2">
-                      Problem
-                    </dt>
+                    <dt className="text-xs font-medium text-foreground/70 mb-2">Problem</dt>
                     <dd className="text-foreground/85">{w.problem}</dd>
                   </div>
                   <div>
-                    <dt className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-2">
-                      Action
-                    </dt>
+                    <dt className="text-xs font-medium text-foreground/70 mb-2">Action</dt>
                     <dd className="text-foreground/85">{w.action}</dd>
                   </div>
                   <div className="border-l-2 border-accent bg-muted px-4 py-4 md:-my-1">
-                    <dt className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground mb-2">
-                      Outcome
-                    </dt>
+                    <dt className="text-xs font-medium text-foreground/70 mb-2">Outcome</dt>
                     <dd className="text-foreground font-medium">{w.outcome}</dd>
                   </div>
                 </dl>

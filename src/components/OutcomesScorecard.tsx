@@ -83,14 +83,11 @@ export function OutcomesScorecard() {
     >
       <div className="mx-auto max-w-[1280px] px-4 py-16 sm:px-6 sm:py-20 lg:px-12 lg:py-28">
         <div className="max-w-3xl">
-          <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
-            Engineering outcomes
-          </p>
           <h2
             id="scorecard-heading"
             className="font-display text-3xl leading-[1.02] tracking-tight sm:text-4xl lg:text-5xl"
           >
-            Efficiency is not <em className="italic text-accent">productivity</em>
+            Efficiency is not productivity
           </h2>
           <p className="mt-6 text-base leading-relaxed text-muted-foreground sm:text-lg">
             AI makes writing code faster, not shipping software. A developer can finish a task in
@@ -102,9 +99,7 @@ export function OutcomesScorecard() {
         <div className="mt-12 grid gap-x-16 gap-y-10 sm:grid-cols-2 lg:mt-16">
           {definitions.map((d) => (
             <article key={d.label} className="border-t border-rule pt-6">
-              <div className="font-mono text-xs uppercase tracking-[0.2em] text-accent">
-                {d.label}
-              </div>
+              <div className="text-xs text-accent">{d.label}</div>
               <p className="mt-3 font-display text-xl leading-tight tracking-tight sm:text-2xl">
                 {d.line}
               </p>
@@ -132,9 +127,7 @@ export function OutcomesScorecard() {
           <div className="mt-10 grid gap-x-12 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
             {groups.map((g) => (
               <div key={g.name} className="min-w-0">
-                <div className="border-t border-rule pt-4 font-mono text-xs uppercase tracking-[0.2em] text-accent">
-                  {g.name}
-                </div>
+                <div className="border-t border-rule pt-4 text-xs text-accent">{g.name}</div>
                 <dl className="mt-4 space-y-5">
                   {g.metrics.map(([term, why]) => (
                     <div key={term}>
@@ -172,9 +165,7 @@ export function OutcomesScorecard() {
             <div className="mt-8 grid gap-x-10 gap-y-8 sm:grid-cols-2">
               {rules.map((r) => (
                 <article key={r.name} className="border-t border-rule pt-4">
-                  <div className="font-mono text-xs uppercase tracking-[0.2em] text-accent">
-                    {r.name}
-                  </div>
+                  <div className="text-xs text-accent">{r.name}</div>
                   <p className="mt-3 text-sm leading-relaxed text-foreground sm:text-base">{r.when}</p>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
                     {r.then}
