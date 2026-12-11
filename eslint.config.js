@@ -8,7 +8,8 @@ import tseslint from "typescript-eslint";
 export default tseslint.config(
   // scratch/ holds local, gitignored artifacts -- one-off probes and preview
   // builds. Linting them fails the whole run over throwaway files.
-  { ignores: ["dist", ".output", ".vinxi", ".tanstack", "scratch", "node_modules.bak"] },
+  // .claude/ holds agent skills and local tool config, not site source.
+  { ignores: ["dist", ".output", ".vinxi", ".tanstack", ".claude", "scratch", "node_modules.bak"] },
   {
     extends: [js.configs.recommended, ...tseslint.configs.recommended],
     files: ["**/*.{ts,tsx}"],
